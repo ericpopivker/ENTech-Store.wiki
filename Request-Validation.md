@@ -1,4 +1,16 @@
-	StoreRegisterCommand
+Requirements
+- First do Data Annotations validation
+- Then do custom validation where it is needed
+- Order of validation is important
+- Each Custom Validator may have dependent properties that if already failed validation, then custom validation doesn't run
+ 
+
+
+
+
+Approach
+
+        StoreRegisterCommand
 	{
 			Execute()
 			{
@@ -8,37 +20,41 @@
 
 			ValidateRequest()
 			{
-				 validators = GetRequestValidators();
-				 _requestValidatorService.Execute(validators);
+				ValidateDataAnnotations
+                                ValidateCustom1
+                                ValidateCustom2
+                                ValidateCustom3
 			}
+       }
+
+       
+       IValidator  //May have dependencies on other services
+       {
+           Validate();
+       }
+			
+
+       IRequestValidator
+       {
+          Validate();
+       }
 
 
-			GetRequestValidators
-			{
-             
-				validator = _validatorFactory.Create<DataAnnotationsValidator>();
-             
+       DataAnnotationsRequestValidator : IRequestValidator
+       {
+          Validate();
+       }
 
-                       
-				reqValidators.Add
-						 new RequestValidator<
- 
-			}
-	}
+       SinglePropertyRequestValidator : IRequestValidator
+       {
+          DependentProperties
+          TargetProperty
+          Validate();
+       }
 
-
-
-	IValidator<TValidatorResult, TValidatorOptions>
-	{
-		  TValidatorResult Validate(TValidatorOptions)
-	}
-
-
-	IRequestValidator
-	{
-		 //Properties that need to be valid before performing validation. If not valid than skipped
-		 DependentProperties 
-		 TargetProperties   //Properties that are getting validated. Usually just one
-     
-		 Validate();   //returns dictionary of Properties and errors
-	}
+       MultiPropertyRequestValidator : IRequestValidator
+       {
+          DependentProperties
+          TargetProperties
+          Validate();
+       }
