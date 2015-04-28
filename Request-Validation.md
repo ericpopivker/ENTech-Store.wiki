@@ -3,6 +3,7 @@ Requirements
 - Then do custom validation where it is needed
 - Order of validation is important
 - Each Custom Validator may have dependent properties that if already failed validation, then custom validation doesn't run
+- If Validation fails return list of ArgumentErrors ( PropertyName, ErrorCode, ErrorMessage).
  
 
 
