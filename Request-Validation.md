@@ -59,3 +59,13 @@ Approach
           TargetProperties
           Validate();
        }
+          
+       RequestValidatorService
+       {
+           Validate(List of IRequestValidator);
+       }
+        
+       ValidatorFactory
+       {
+           IValidator Create();  //Uses IOC COntainer
+       }
