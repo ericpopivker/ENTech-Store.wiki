@@ -27,8 +27,8 @@ StoreRegisterCommand
         }
 }
 
-//Low level validator.  May have dependencies on other services, etc..
-//In IoC containter resolved through ValidatorFactory
+
+
 IValidator<TValidatorResult, TValidatorOptions>
 {
       TValidatorResult Validate(TValidatorOptions)
