@@ -8,7 +8,7 @@ UnitOfWork encapsulates DbCOntext and has methods to Add/Update/Delete entities,
 
 Queries are incapsulated using query objects to make unit testing easier
 
-        public class CmsFindContentBlocksCommand: InternalCommandBase<IUnitOfWork, CmsFindContentBlocksRequest, CmsFindContentBlocksResponse>
+	public class CmsFindContentBlocksCommand: InternalCommandBase<IUnitOfWork, CmsFindContentBlocksRequest, CmsFindContentBlocksResponse>
 	{
 		public CmsFindContentBlocksCommand(IUnitOfWork unitOfWork)
 			: base(unitOfWork)
