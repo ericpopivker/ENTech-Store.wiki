@@ -20,10 +20,10 @@ Entities
 
 Services
 
-* Internal - Services where all logic lives
-* External.ForCustomer    - layer on top of Internal Services that limits functionality to customer flows
-* External.ForStoreAdmin  -  layer on top of Internal Services that limits functionality to store admin
-* External.ForSystemAdmin - System Admin Services - can match Internal services.  Include any functionality only accessible to Super Admin.
+* .Internal - Services where all logic lives
+* .External.ForCustomer    - layer on top of Internal Services that limits functionality to customer flows
+* .External.ForStoreAdmin  -  layer on top of Internal Services that limits functionality to store admin
+* .External.ForSystemAdmin - System Admin Services - can match Internal services.  Include any functionality only accessible to Super Admin.
 
 
 
@@ -35,6 +35,6 @@ Services.Tests
 
 
 Api
- Mapping layer between Services and JSON/Rest API
- Shouldn't have any logic.  
- Used by FE, IPhone app and other 3rd party clients.
+* Mapping layer between Services and JSON/Rest API
+* Shouldn't have any logic.  
+* Used by FE, IPhone app and other 3rd party clients.
