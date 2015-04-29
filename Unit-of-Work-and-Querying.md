@@ -1,10 +1,10 @@
-# Unit of Work
+## Unit of Work
 
 UnitOfWork is setup in ExternalCommand and then injected in all Internal Services that need it.
 
 UnitOfWork encapsulates DbCOntext and has methods to Add/Update/Delete entities, Query and SaveChanges.
 
-# Queries
+## Queries
 
 Queries are incapsulated using query objects to make unit testing easier
 
@@ -38,4 +38,3 @@ Queries are incapsulated using query objects to make unit testing easier
 			return items.Select(Mapper.Map<ContentBlock, ContentBlockDto>);
 		}
 	}
-
