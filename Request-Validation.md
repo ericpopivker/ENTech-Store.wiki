@@ -8,8 +8,11 @@ Requirements
 
 
 
+Approach 1
+https://github.com/JeremySkinner/FluentValidation
 
-Approach
+
+Approach 2
 
         StoreRegisterCommand
 	{
