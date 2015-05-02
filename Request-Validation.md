@@ -11,6 +11,8 @@ Requirements
 Approach 1
 
 https://github.com/JeremySkinner/FluentValidation
+Need to check how unit testable
+Is it better then Data Annotations?
 
 
 Approach 2
