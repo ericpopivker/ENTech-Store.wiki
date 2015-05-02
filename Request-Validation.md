@@ -17,7 +17,7 @@ Is it better then Data Annotations?
 
 Approach 2
 
-        StoreRegisterCommand
+        StoreCreateCommand
 	{
 			Execute()
 			{
