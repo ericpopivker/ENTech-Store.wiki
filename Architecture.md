@@ -42,7 +42,6 @@ Api
 * .ForCustomer - Controllers for Customer API
 
 
-
 * Mapping layer between Services and JSON/Rest API
 * Shouldn't have any logic.  
 * Used by FE, IPhone app and other 3rd party clients.
