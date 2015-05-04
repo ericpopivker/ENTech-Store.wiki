@@ -35,6 +35,14 @@ Services.Tests
 
 
 Api
+
+* Web entry point and Help documentation
+* .ForPartner - Controllers for Partner API
+* .ForStoreAdmin - Controllers for Store Admin API
+* .ForCustomer - Controllers for Customer API
+
+
 * Mapping layer between Services and JSON/Rest API
 * Shouldn't have any logic.  
 * Used by FE, IPhone app and other 3rd party clients.
+
