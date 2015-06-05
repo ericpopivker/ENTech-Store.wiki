@@ -6,8 +6,16 @@
 * Query reuse should be limited, and developer should always try to optimize query for specific case instead of trying to reuse Find query for everything
 * Use Expressions or another way to handle common conditons
 
+## Proof Of Concept
 
-## Approaches
+* ProductFindCommand
+- Filter by: Name
+- Sort by: Name, Id
+
+* ProductGetByIdCommand
+
+
+## Current Implementation 
 
 Queries are incapsulated using query objects to make unit testing easier
 
