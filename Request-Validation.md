@@ -19,11 +19,14 @@ Price > 0 and valid currency
 Product Name must be unique in this Store
 
 - Validate ProductUpdateRequest
+
 Id is valid product Id
+
 Reuse the rest of validation as ProductCreateRequest
 
 
 - Validate ProductDeleteRequest
+
 Id is valid
 
 
