@@ -30,8 +30,7 @@ Reuse the rest of validation as ProductCreateRequest
 Id is valid
 
 
-
-
+# Possible Approaches
 
 Approach 1
 
