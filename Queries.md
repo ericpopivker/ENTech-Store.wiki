@@ -9,10 +9,17 @@
 ## Proof Of Concept
 
 * ProductFindCommand
-- Filter by: Name
-- Sort by: Name, Id
+
+Filter by: Name
+Sort by: Name, CreatedAt
 
 * ProductGetByIdCommand
+
+
+* OrderFindCommand
+    
+Filter by: FromSubmittedAt, ToSubmittedAt, CustomerName
+Sort by: SubmittedAt, Total, CustomerFirstName, CustomerLastName
 
 
 ## Current Implementation 
