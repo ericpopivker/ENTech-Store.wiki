@@ -1,4 +1,4 @@
-Requirements
+# Requirements
 - Do Request Validation before execute
 - Should be able to do simple validation like Required, MaxSize
 - Also complex validation like Unique name
@@ -7,7 +7,7 @@ Requirements
 - Some Argument ErrorCodes will be common/shared, like Required, DoesNotExist, etc... But some will be specific to module. Like "Product name is not unique".  So each module may have its ow list of ErrorCodes specifc to that module. Need to make sure it doesn't conflict with other modules.
 
 
-For POC  in StoreAdmin -> StoreModule
+## For POC  in StoreAdmin -> StoreModule
 - Validate ProductCreateRequest
 
 Id shouldn't be set
