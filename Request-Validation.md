@@ -9,9 +9,13 @@ Requirements
 
 For POC  in StoreAdmin -> StoreModule
 - Validate ProductCreateRequest
+
 Id shouldn't be set
+
 Product Name is required
+
 Price > 0 and valid currency
+
 Product Name must be unique in this Store
 
 - Validate ProductUpdateRequest
