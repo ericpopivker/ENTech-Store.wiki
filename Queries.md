@@ -23,6 +23,8 @@ Filter by: FromSubmittedAt, ToSubmittedAt, CustomerName
 
 Sort by: SubmittedAt, Total, CustomerFirstName, CustomerLastName
 
+* Use queries in some validators like StoreIdExists...
+
 
 ## Current Implementation 
 
