@@ -11,6 +11,7 @@
 * ProductFindCommand
 
 Filter by: Name
+
 Sort by: Name, CreatedAt
 
 * ProductGetByIdCommand
@@ -19,6 +20,7 @@ Sort by: Name, CreatedAt
 * OrderFindCommand
     
 Filter by: FromSubmittedAt, ToSubmittedAt, CustomerName
+
 Sort by: SubmittedAt, Total, CustomerFirstName, CustomerLastName
 
 
