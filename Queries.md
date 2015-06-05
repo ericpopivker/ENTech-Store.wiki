@@ -1,10 +1,13 @@
-## Unit of Work
+## Requirements
+* Should be able to mock queries to DB to allow for proper unit testing
+* Query should return disconnected Entities/Projections, so making changes to them shouldn't affect DB
+* No Lazy Loading
+* Should be possible to Optimize query by splitting it into several EF statements on different entities
+* Query reuse should be limited, and developer should always try to optimize query for specific case instead of trying to reuse Find query for everything
+* Use Expressions or another way to handle common conditons
 
-UnitOfWork is setup in ExternalCommand and then injected in all Internal Services that need it.
 
-UnitOfWork encapsulates DbCOntext and has methods to Add/Update/Delete entities, Query and SaveChanges.
-
-## Queries
+## Approaches
 
 Queries are incapsulated using query objects to make unit testing easier
 
